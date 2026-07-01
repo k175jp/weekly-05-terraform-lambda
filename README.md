@@ -12,19 +12,12 @@ This project was created as part of my weekly development series.
 
 ## Tech Stack
  - Terraform
- - Python (AWS Lambda)
- - AWS Cloud (Lambda, IAM, CloudWatch)
-
-## Prerequisites
- - AWS CLI installed and configured
- - Terraform installed
+ - Python
+ - AWS Cloud
 
 ## Getting Started
 ### Initialize and Deploy
 ```bash
-# Navigate to the project directory
-cd weekly-05-terraform-lambda
-
 # Initialize Terraform
 terraform init
 
@@ -36,18 +29,17 @@ terraform apply
 ```
 
 ### Cleanup
-To destroy the infrastructure and avoid any potential future costs:
+To destroy the infrastructure:
 ```bash
 terraform destroy
 ```
 
 ## Purpose
-The goal of this project is to practice:
+The goal of this project was to practice:
  - IaC (Infrastructure as Code) using Terraform
  - Serverless architecture with AWS Lambda
  - AWS Free Tier resource management
  - Cost-conscious infrastructure configuration
 
 ## Notes
-
 This is a small experimental project focused on learning and implementation rather than production readiness.
